@@ -17,7 +17,9 @@ import { promisify } from "node:util";
 
 const execFileAsync = promisify(execFile);
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const ROOT = path.resolve(__dirname, "..");
+const ROOT = path.basename(__dirname) === "scripts"
+  ? path.resolve(__dirname, "..")
+  : __dirname;
 const REPO_ROOT = path.resolve(ROOT, "..", "..");
 
 function loadEnv() {

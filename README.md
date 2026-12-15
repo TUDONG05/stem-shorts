@@ -42,6 +42,8 @@ Three things follow from that, which the code-generation approach struggles to g
 
 ## Quickstart
 
+To try the pipeline without installing dependencies locally, you can [run stem-shorts online in your browser](https://socialistic.ai/en/skill/stem-shorts-b4e502?utm_source=github&utm_medium=readme&utm_campaign=20261204-vibe-knowledge-explainer&utm_content=hyperlink) (no API key needed for computed visuals and narration).
+
 ```bash
 # In Claude Code
 /plugin marketplace add TUDONG05/stem-shorts
